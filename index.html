@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>シンプルお天気アプリ</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="weather-app">
+      <h1>シンプルお天気アプリ</h1>
+
+      <div class="search-box">
+        <input type="text" id="city-input" placeholder="都市名を入力してください" class="city-input" />
+        <button id="search-button" class="search-button">検索</button>
+      </div>
+
+      <div class="weather-display" id="weather-display">
+        <!-- 天気情報がここに表示されます -->
+
+        <p class="message">ローマ字で都市名を入力して天気を検索してください。</p>
+        <p class="message">例: tokyo</p>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
